@@ -1,0 +1,121 @@
+text,label
+"My credit card was charged twice for the same order",billing_issue
+"I need a refund for my last invoice immediately",billing_issue
+"The payment gateway keeps rejecting my card",billing_issue
+"I was charged the wrong amount on my subscription",billing_issue
+"My invoice shows charges I don't recognize",billing_issue
+"I can't update my billing information on the portal",billing_issue
+"My free trial ended but I was still charged",billing_issue
+"I need a copy of all my invoices from last year",billing_issue
+"My payment failed but the order still went through",billing_issue
+"I want to cancel and get a full refund",billing_issue
+"We are completely down in production right now",high_priority
+"Our entire team cannot access the platform this is urgent",high_priority
+"We go live with a client in two hours and nothing is working",high_priority
+"Critical bug in production affecting all customers",high_priority
+"System has been down for three hours we are losing money",high_priority
+"I need this fixed today or we are cancelling our contract",high_priority
+"CEO is waiting on this issue please escalate immediately",high_priority
+"Our integration is broken and we have a demo in one hour",high_priority
+"All API calls are returning 500 errors since this morning",high_priority
+"We have a board presentation tomorrow and the export is broken",high_priority
+"It would be great if you could add a dark mode",feature_request
+"Can you build an integration with Slack?",feature_request
+"I would love to see bulk export functionality",feature_request
+"Please add two factor authentication to the login page",feature_request
+"Can you add keyboard shortcuts to the dashboard?",feature_request
+"It would be helpful to have a mobile app version",feature_request
+"Please add the ability to export reports as PDF",feature_request
+"Can you integrate with Zapier or Make?",feature_request
+"I would like to see better filtering options in the search",feature_request
+"Can you add a way to tag and organize items by team?",feature_request
+"How do I reset my password?",general_inquiry
+"Where can I find the API documentation?",general_inquiry
+"What are your support hours?",general_inquiry
+"How many users can I add to my account?",general_inquiry
+"Can I change my username?",general_inquiry
+"What file formats do you support for import?",general_inquiry
+"How do I invite a team member to my workspace?",general_inquiry
+"Is there a limit on how many projects I can create?",general_inquiry
+"How do I change the language settings?",general_inquiry
+"Where do I find my account ID?",general_inquiry
+"I have been billed twice this month and need it resolved",billing_issue
+"My subscription renewed but I already cancelled it",billing_issue
+"The discount code was not applied to my invoice",billing_issue
+"I need an official receipt for my company expenses",billing_issue
+"My bank is showing a pending charge I don't understand",billing_issue
+"URGENT our payment processor integration just stopped working",high_priority
+"Nothing is loading on our end please help immediately",high_priority
+"We have customers unable to complete purchases right now",high_priority
+"This is a showstopper bug blocking our entire workflow",high_priority
+"Production database is throwing errors need help now",high_priority
+"Would be amazing to have a Notion integration",feature_request
+"Can you add version history to documents?",feature_request
+"Please build an audit log so we can track team activity",feature_request
+"I want to be able to schedule reports to run automatically",feature_request
+"Can you add a comments section to each item?",feature_request
+"How do I export my data if I decide to leave?",general_inquiry
+"Do you offer nonprofit or educational discounts?",general_inquiry
+"Can I use the platform offline?",general_inquiry
+"What is your uptime SLA?",general_inquiry
+"How do I connect my Google account?",general_inquiry
+"Charged full price after being promised a discount",billing_issue
+"I need to downgrade my plan and get a partial refund",billing_issue
+"My payment method expired how do I update it?",billing_issue
+"Can I pay annually instead of monthly?",billing_issue
+"Why did my bill go up this month without any notice?",billing_issue
+"Everything broke after your last update this is unacceptable",high_priority
+"We cannot send any emails through the platform right now",high_priority
+"Our webhook has stopped firing and we have orders backing up",high_priority
+"The dashboard is completely blank for all of our users",high_priority
+"We are a hospital and this system failure is affecting patient care",high_priority
+"Please add an undo button for deleted items",feature_request
+"Can you add multi-language support to the interface?",feature_request
+"I want to be able to customize the color scheme",feature_request
+"Would love drag and drop functionality in the editor",feature_request
+"Can you add a calendar view to the project timeline?",feature_request
+"What browsers do you officially support?",general_inquiry
+"How do I merge two accounts?",general_inquiry
+"Is my data backed up automatically?",general_inquiry
+"How long does it take to process a refund?",general_inquiry
+"Can I have multiple workspaces under one account?",general_inquiry
+"I was charged after I deleted my account",billing_issue
+"My referral credit was never applied to my account",billing_issue
+"The annual plan price on your website does not match what I was charged",billing_issue
+"I need a VAT invoice for my purchase",billing_issue
+"My company card is being declined but has sufficient funds",billing_issue
+"Login is broken for every single one of our employees",high_priority
+"We have a regulatory deadline today and your system is down",high_priority
+"Our clients are unable to access their reports right now",high_priority
+"Every file upload is failing since your maintenance window",high_priority
+"We are hemorrhaging customers because of this outage",high_priority
+"Please add batch operations so we can edit multiple records",feature_request
+"Can you build a native iOS app?",feature_request
+"I want to see analytics on how my team uses the platform",feature_request
+"Please add SSO support for enterprise accounts",feature_request
+"Can you add a Gantt chart view to project management?",feature_request
+"How do I transfer ownership of my account to someone else?",general_inquiry
+"What happens to my data if I cancel my subscription?",general_inquiry
+"Do you have a status page for system outages?",general_inquiry
+"Can I white label the platform for my clients?",general_inquiry
+"How do I enable two factor authentication?",general_inquiry
+"I dispute this charge and want it reversed immediately",billing_issue
+"My upgrade did not unlock the features I paid for",billing_issue
+"I was promised a three month free extension and it was never applied",billing_issue
+"Please send me a breakdown of all charges from this year",billing_issue
+"My payment confirmation email never arrived",billing_issue
+"All of our automations stopped running two hours ago",high_priority
+"We cannot access any historical data since the update",high_priority
+"Our entire sales team is blocked and we have a quota deadline",high_priority
+"The mobile app crashes immediately on launch for all users",high_priority
+"We are getting security certificate errors on your domain",high_priority
+"Can you add a way to set recurring tasks?",feature_request
+"Please build a Chrome extension for quick capture",feature_request
+"I want to be able to pin important items to the top",feature_request
+"Can you add email digest notifications?",feature_request
+"Please add a public API so we can build our own integrations",feature_request
+"How do I set up my team's permissions and roles?",general_inquiry
+"What is the maximum file size I can upload?",general_inquiry
+"How do I contact your sales team?",general_inquiry
+"Can I import data from my old system?",general_inquiry
+"Where can I find video tutorials for getting started?",general_inquiry
